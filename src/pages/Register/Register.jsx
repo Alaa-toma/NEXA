@@ -1,6 +1,5 @@
 import React from 'react'
-import { Container, Box, TextField, Typography } from "@mui/material";
-import { Button, TextField } from "@mui/material";
+import { Container, Box, TextField, Typography, Button } from "@mui/material";
 
 export default function Register() {
   return (
