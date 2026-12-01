@@ -1,9 +1,23 @@
 import React from 'react'
+import Container, { Box, TextField, Typography } from '@mui/material'
 
 export default function Register() {
   return (
-    <div>
-      
-    </div>
+    <Container maxWidth="sm">
+      <Box>
+        <Typography component={h1} sx={{textAlign:'center'}}> Crete Accounte </Typography>
+      </Box>
+
+      <Box component={'form'}>
+        <TextField label="Full Name" fullWidth margin='normal' ></TextField>
+        <TextField label="User Name" fullWidth margin='normal'></TextField>
+        <TextField label="Email" fullWidth margin='normal'></TextField>
+        <TextField label="Phone Number" fullWidth margin='normal'></TextField>
+        <TextField label="Password" fullWidth margin='normal'></TextField>
+
+
+        <button type='submit' variant="contained"  > Rigester </button>
+      </Box>
+    </Container>
   )
 }
