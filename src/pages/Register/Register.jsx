@@ -1,5 +1,6 @@
 import React from 'react'
-import Container, { Box, TextField, Typography } from '@mui/material'
+import { Container, Box, TextField, Typography } from "@mui/material";
+import { Button, TextField } from "@mui/material";
 
 export default function Register() {
   return (
@@ -16,7 +17,7 @@ export default function Register() {
         <TextField label="Password" fullWidth margin='normal'></TextField>
 
 
-        <button type='submit' variant="contained"  > Rigester </button>
+        <Button type='submit' variant="contained"  > Rigester </Button>
       </Box>
     </Container>
   )
